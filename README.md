@@ -4,7 +4,7 @@
 [English](#example-of-pagination-with-spring-boot-using-the-data-jpa-module)
 ---
 
-# # Exemplo de Paginação com Spring Boot usando o módulo Data JPA
+# Exemplo de Paginação com Spring Boot usando o módulo Data JPA
 
 Bem-vindo ao exemplo de uso do módulo Spring Data JPA do Spring Boot para aplicar paginação em rotas GET.
 É um exemplo simples onde eu utilizei as classes Pageable e Page para construir a lógica. Também foi efetuado testes de integração.
